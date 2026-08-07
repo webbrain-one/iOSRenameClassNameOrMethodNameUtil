@@ -8,7 +8,7 @@ root = os.path.abspath('.')
 #需要忽略的文件后缀
 ignoredTrail = [".py"]
 #需要忽略的文件夹
-ignoredDirPath   = ["/Users/liyingchun/Downloads/test/Test"]
+ignoredDirPath   = ["Pods", ".git", "build"]
 #原来的前缀
 oldPrefix="zzz_" 
 #新前缀
@@ -32,7 +32,7 @@ def isIgnoredByTrail(filePath):
 #是否根据文件夹路径葫芦
 def isIgnoredByDirPath(dirpath):
   for path in ignoredDirPath:
-    if dirpath == path:
+    if path in dirpath:
       print "忽略目录：" + path
       return bool(1)
   return bool(0)
